@@ -1,0 +1,16 @@
+# File rahasia / kredensial (jangan pernah di-push ke GitHub)
+.env
+.env.*
+*.key
+*.pem
+*secret*
+
+# Dokumen internal / PDF tugas (berisi nama mahasiswa & dosen)
+FinTrack_SRS_Final.pdf
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
