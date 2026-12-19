@@ -7,8 +7,8 @@ CARA MENJALANKAN DI WINDOWS + VS CODE
 3. Klik kanan di area kode lalu pilih "Open with Live Server" (disarankan menggunakan Live Server atau GitHub Pages agar koneksi Supabase & penyimpanan sesi berjalan optimal).
 
 AKUN DEMO
-Email      : sarah@fintrack.demo
-Kata sandi : fintrack123
+Email      : firah@fintrack.demo
+Kata sandi : firah123
 (Jika belum ada di Supabase, akun demo + 42 data contoh otomatis dibuat saat pertama kali login.)
 
 FITUR APLIKASI

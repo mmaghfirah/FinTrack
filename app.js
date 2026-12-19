@@ -1,7 +1,7 @@
 'use strict';
 
-const SUPABASE_URL = 'https://trymcshyejjugooeetka.supabase.co';
-const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_SZ2Hi3BQk2meIS2r2tchSw_n3THuTIH';
+const SUPABASE_URL = "https://znvrkdlyusycxbgalmnb.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_KV2m-vp4TqGmmMDaWLLPyQ_YbrIhNfP";
 const REMEMBER_PREF_KEY = 'fintrack_remember_me';
 
 const CATEGORIES = ['Makan', 'Transport', 'Kuota', 'Kuliah', 'Hiburan', 'Lainnya'];
